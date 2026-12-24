@@ -2590,6 +2590,83 @@ const BENINO = {
  podio:["E mo' chi lo sente, a questo!"],
  titoli:["Un premio per tutti. Non si accettano reclami."]
 };
+
+/* ====== SECONDA SCORTA: il gioco usa prima le domande mai uscite su questo computer ====== */
+const EXTRA = {
+ quiz:[
+  {q:"A Verona e a Bergamo, chi porta i regali il 13 dicembre?",o:["Santa Lucia","La Befana","San Nicola","Il corriere, in ritardo"],n:"Santa Lucia. Il corriere passa il 27, quando non sei in casa."},
+  {q:"Quale di questi NON è un dono dei Re Magi?",o:["L'argento","L'oro","L'incenso","La mirra"],n:"L'argento. E nessuno ha mai capito che farsene della mirra."},
+  {q:"Con che cosa si condiscono, per tradizione, gli spaghetti della Vigilia a Napoli?",o:["Con le vongole","Con la carbonara","Col pesto","Col ketchup"],n:"Vongole. Chi ha pensato al ketchup si alzi da tavola."},
+  {q:"Nei presepi napoletani del Settecento, di che materiale sono le teste dei pastori?",o:["Terracotta","Plastica","Marzapane","Marmo"],n:"Terracotta. Io infatti ho la testa dura."},
+  {q:"Quale renna di Babbo Natale ha il naso rosso?",o:["Rudolph","Bambi","Cometa","Quella che ha bevuto"],n:"Rudolph. Dice che è raffreddore."},
+  {q:"Nella smorfia napoletana, che numero fa 'o pazzo?",o:["22","10","56","81"],n:"22, 'o pazzo. Adesso guardate chi avete seduto accanto."},
+  {q:"Quale dolce napoletano di Natale ha la forma di una S?",o:["Il susamiello","Il mostacciolo","Lo struffolo","La sfogliatella"],n:"Il susamiello. S come «sono pieno, dammene un altro»."},
+  {q:"Quale strumento accompagna la zampogna degli zampognari?",o:["La ciaramella","Il clarinetto","L'ukulele","La grattugia"],n:"La ciaramella. Insieme si sentono da tre paesi più in là."},
+  {q:"A tombola, due numeri sulla stessa riga come si chiamano?",o:["Ambo","Terno","Doppietta","Miracolo"],n:"Ambo. Per qualcuno, l'unica gioia della giornata."},
+  {q:"Da quale Paese arriva la pianta chiamata Stella di Natale?",o:["Messico","Finlandia","Olanda","Vomero"],n:"Dal Messico. Poi arriva a casa tua e muore il 28."},
+  {q:"In quale Paese si trova Rovaniemi, la città di Babbo Natale?",o:["Finlandia","Norvegia","Islanda","Molise"],n:"Finlandia. Il Molise è ancora sotto indagine."},
+  {q:"Da quale Paese viene il tronchetto di Natale, quello al cioccolato?",o:["Francia","Svizzera","Austria","Belgio"],n:"Francia. Loro mangiano il tronco, noi l'insalata di rinforzo."}
+ ],
+ emoji:[
+  {q:"🐚🐚🍝🌿",o:["Spaghetti alle vongole","La Sirenetta","Zuppa di cozze","Linguine all'astice"],n:"Spaghetti alle vongole. Contate i gusci: qualcuno ne ha presi di più."},
+  {q:"🚂❄️🎅🔔",o:["Polar Express","La freccia azzurra","Assassinio sull'Orient Express","Regionale per Salerno"],n:"Polar Express. Il Regionale avrebbe fatto quaranta minuti di ritardo."},
+  {q:"🔔🔔🛷🎶",o:["Jingle Bells","Campana Sera","Bianco Natale","Din don dan"],n:"Jingle Bells: la musica che sentite da un'ora."},
+  {q:"👸❄️⛄👭",o:["Frozen","Biancaneve","Cenerentola","La regina delle granite"],n:"Frozen. Scusate per la canzone che avete in testa adesso."},
+  {q:"🥦🫒🌶️💪",o:["Insalata di rinforzo","Minestra maritata","Friarielli","Dieta di gennaio"],n:"Insalata di rinforzo. I muscoli erano l'indizio."},
+  {q:"🎃💀🎁🎄",o:["Nightmare Before Christmas","Coco","La sposa cadavere","Il cenone finito male"],n:"Nightmare Before Christmas. In italiano: «chi ha invitato pure loro?»."},
+  {q:"👦🎫🍫🏭",o:["La fabbrica di cioccolato","Hansel e Gretel","Matilda","Il gusto delle feste"],n:"La fabbrica di cioccolato. Dopo Natale, la fabbrica siamo noi."},
+  {q:"🧝🏙️🗽🍝",o:["Elf","Il Signore degli Anelli","Santa Clause","Un elfo a Mergellina"],n:"Elf: quello che mette lo sciroppo sugli spaghetti. Da denuncia."}
+ ],
+ chi:[
+  {q:"Chi si alza per primo a «prendere un caffè» quando c'è da sparecchiare?"},
+  {q:"Chi piange davanti ai film di Natale e dice che è allergia?"},
+  {q:"Chi racconta la stessa storia a ogni pranzo di famiglia?"},
+  {q:"Chi resisterebbe di meno senza telefono?"},
+  {q:"Chi manda più buongiorno con i glitter su WhatsApp?"},
+  {q:"Chi urlerebbe di più se scappasse il capitone in cucina?"},
+  {q:"Chi compra i regali il 24 alle sette di sera?"},
+  {q:"Chi canterebbe al karaoke senza farsi pregare?"},
+  {q:"Chi sopravviverebbe di meno su un'isola deserta?"},
+  {q:"Chi comincia la dieta il 7 gennaio e la finisce l'8?"}
+ ],
+ vero:[
+  {q:"In Ucraina si decora l'albero di Natale con ragnatele finte, perché portano fortuna.",v:1,n:"Vero! Da noi le ragnatele ci stanno già, ma dietro al mobile."},
+  {q:"In Svezia tantissime famiglie, ogni Vigilia, si fermano a guardare in TV lo stesso programma di Paperino.",v:1,n:"Vero! Noi abbiamo la poltrona, loro il papero."},
+  {q:"A Oaxaca, in Messico, il 23 dicembre c'è una gara di sculture fatte coi ravanelli.",v:1,n:"Vero! Si chiama Notte dei Ravanelli. Ci fanno pure i presepi."},
+  {q:"In Canada le letterine a Babbo Natale hanno un codice postale tutto loro: H0H 0H0.",v:1,n:"Vero! Letto ad alta voce fa «ho ho ho»."},
+  {q:"In Islanda, la notte della Vigilia, bisogna lasciare il forno acceso per legge, così Babbo Natale si scalda.",v:0,n:"Panzana. Spegnete il forno, per favore."},
+  {q:"In Portogallo si paga una multa se si smonta l'albero prima della Befana.",v:0,n:"Panzana. Se no qualcuno lo terrebbe fino a Pasqua. Ah, già lo fa."},
+  {q:"Nel 1950 un paese vicino Napoli elesse un capitone sindaco onorario.",v:0,n:"Panzana. Però qualcuno di voi l'avrebbe votato."}
+ ],
+ numero:[
+  {q:"Quanti minuti dura tutto il giorno di Natale, da mezzanotte a mezzanotte?",a:1440,u:"minuti",n:"1440 minuti. Di cui 900 seduti a tavola."},
+  {q:"In che anno andò in scena per la prima volta «Natale in casa Cupiello»?",a:1931,u:"",n:"1931, proprio il giorno di Natale, a Napoli."},
+  {q:"Quanti chilometri ci sono in linea d'aria da Napoli a New York?",a:7080,u:"km",n:"Circa 7080 km. Lo zio d'America aveva la scusa buona."},
+  {q:"In che anno uscì al cinema, in America, «Mamma, ho perso l'aereo»?",a:1990,u:"",n:"1990. Kevin adesso ha i dolori alla schiena."},
+  {q:"Quanti numeri ci sono su una cartella della tombola?",a:15,u:"",n:"15. E mai uno che esca."}
+ ],
+ indizi:[
+  {q:"Quale parola si lega a tutti?",c:["Cuccagna","Motore","Genealogico","Palline","Natale"],a:["albero","alberi","l albero"],n:"ALBERO: della cuccagna, motore, genealogico, con le palline e di Natale."},
+  {q:"Quale parola si lega a tutti?",c:["Gatto","Bufera","Palla","Fiocco","Pupazzo"],a:["neve","nevi","la neve"],n:"NEVE: il gatto delle nevi, la bufera, la palla, il fiocco e il pupazzo."},
+  {q:"Quale parola si lega a tutti?",c:["Geografica","Igienica","Credito","Identità","Regalo"],a:["carta","carte","la carta"],n:"CARTA: geografica, igienica, di credito, d'identità e da regalo."},
+  {q:"Quale parola si lega a tutti?",c:["Rotonda","Periodica","Pitagorica","Calda","Apparecchiata"],a:["tavola","tavole","la tavola"],n:"TAVOLA: rotonda, periodica, pitagorica, calda e, finalmente, apparecchiata."}
+ ],
+ finale:[
+  {q:"Chi ha scritto «Canto di Natale», quello con Scrooge?",o:["Charles Dickens","William Shakespeare","Oscar Wilde","Paperon de' Paperoni"],n:"Dickens. Paperone ha solo riscosso i diritti."},
+  {q:"Nella smorfia, che numero fa 'o muorto che parla?",o:["48","47","90","18"],n:"48. Il 47 è il morto che sta zitto."},
+  {q:"Il pandoro classico è una stella. Con quante punte?",o:["Otto","Cinque","Sei","Dipende dalla fame"],n:"Otto. Adesso qualcuno va a contarle."},
+  {q:"In «Natale in casa Cupiello», chi risponde che il presepe non gli piace?",o:["Il figlio Tommasino","La moglie Concetta","Il portiere","Il bue"],n:"Tommasino. Io e lui non ci parliamo da allora."},
+  {q:"In quale città è ambientato «Una poltrona per due»?",o:["Filadelfia","New York","Chicago","Casoria"],n:"Filadelfia. L'avete visto trenta volte e non lo sapevate."},
+  {q:"In quale città si accende ogni anno il grande albero del Rockefeller Center?",o:["New York","Londra","Toronto","Las Vegas"],n:"New York. Da noi si accende pure, ma salta la corrente."}
+ ]
+};
+PACCHI.push(
+ "Spiega come si fanno gli struffoli parlando come un professore universitario.",
+ "Fai la voce del navigatore che guida Babbo Natale fino a casa vostra.",
+ "Mima un film di Natale: gli altri devono indovinarlo prima che finisca il tempo.",
+ "Convinci tutti che il regalo riciclato che hai portato è un pezzo unico.",
+ "Fai il discorso di fine anno del presidente della tavolata.",
+ "Commenta come un critico d'arte l'ultima cosa rimasta nel tuo piatto.");
 </script><script>/* Musica ed effetti generati dal codice */
 const Suono=(()=>{
  let c,out,mus,muted=(()=>{try{return localStorage.getItem("cap_mute")==="1"}catch(e){return false}})(),timer=null,next=0,pos=0;
@@ -2807,9 +2884,13 @@ function palco(){
   function lobbyPosti(){const b=$("#posti");if(!b)return;const tel=G.mode==="tel";b.replaceChildren(...Object.entries(G.players).map(([id,p])=>h("button",{cls:"posto"+(!tel||p.dev?" on":""),onclick:()=>{if(tel){G.reg=G.reg===id?null:id;push({scr:"lobby"})}else togli(id);lobbyPosti()}},h("i",null,p.av),h("span",null,p.name,G.reg===id?h("small",null,"🎬 regista"):tel&&h("small",null,p.dev?(online[id]?"è a tavola":"telefono in tasca"):"manca")))))}
   function aggiungi(n){n=String(n).trim().slice(0,24);if(!n||Object.values(G.players).some(p=>norm(p.name)===norm(n)))return false;const id="g"+uid(),p=vuoto(n);if(R)R.child("seats/"+id).set({name:n,av:p.av});G.players[id]=p;salva();return true}
   function togli(id){delete G.players[id];if(R)R.child("seats/"+id).remove();salva()}
+  /* ---- domande già uscite: prima le mai viste, poi quelle viste da più tempo */
+  const chiave=(id,x)=>id+":"+(typeof x==="string"?x:x.c?x.a[0]:x.q);
+  function scegli(id,l,n){const v=store.get("cap_viste")||{};return shuffle(l).sort((a,b)=>(v[chiave(id,a)]||0)-(v[chiave(id,b)]||0)).slice(0,n)}
+  function segna(k){if(!k)return;const v=store.get("cap_viste")||{};v[k]=Date.now();store.set("cap_viste",v)}
   /* ---- scaletta */
-  function componi(){const L=[];let pk=0;const pac=shuffle(PACCHI),st=(store.get("cap_storie")||[]).filter(s=>s.t&&s.t.trim());
-    MANCHE.forEach((r,ri)=>{L.push({k:"intro",r:ri});let it=r.items;
+  function componi(){const L=[];let pk=0;const pac=scegli("pacco",PACCHI,3),st=(store.get("cap_storie")||[]).filter(s=>s.t&&s.t.trim());
+    MANCHE.forEach((r,ri)=>{L.push({k:"intro",r:ri});const tutte=[...r.items,...(EXTRA[r.id]||[])];let it=r.id==="vero"?shuffle([...scegli(r.id,tutte.filter(x=>x.v),3),...scegli(r.id,tutte.filter(x=>!x.v),2)]):scegli(r.id,tutte,r.items.length);it=it.map(x=>({...x,kk:chiave(r.id,x)}));
       if(r.id==="vero")it=[...st.slice(0,3).map(s=>({q:s.t.trim(),v:s.v?1:0,n:s.v?"Vero! È storia di famiglia.":"Panzana! Ma poteva succedere."})),...it].slice(0,Math.max(6,it.length));
       it.forEach((x,i)=>{const q={...x,r:ri,i,tot:it.length,id:"q"+L.length};if(r.kind==="choice"){const o=shuffle(x.o.map((t,j)=>[t,j]));q.opts=o.map(a=>a[0]);q.ok=o.findIndex(a=>a[1]===0);delete q.o}if(r.kind==="vero"){q.opts=["È\u00a0vero","È 'na panzana"];q.ok=x.v?0:1}L.push({k:"q",q})});
       if(r.id!=="finale"){L.push({k:"board"});if(ri%2===1)L.push({k:"pacco",d:pac[pk++],id:"p"+pk})}});
@@ -2820,7 +2901,7 @@ function palco(){
   /* ---- domande */
   function adatta(){const d=$("#dom");if(!d)return;const f=[...d.children];let z=1;f.forEach(e=>e.style.zoom="");while(d.scrollHeight>d.clientHeight+1&&z>.62){z-=.04;f.forEach(e=>e.style.zoom=z)}}
   addEventListener("resize",adatta);
-  function domanda(s){const q=s.q,r=MANCHE[q.r],kind=r.kind;fase="ask";G.cur={kind,trov:{}};Suono.musica(.13);
+  function domanda(s){const q=s.q,r=MANCHE[q.r],kind=r.kind;fase="ask";segna(q.kk);G.cur={kind,trov:{}};Suono.musica(.13);
     const base={scr:"ask",qid:G.code+q.id,kind,q:kind==="vero"?"Vero o panzana? La storia è in TV.":q.q,opts:q.opts,unit:q.u};
     let corpo=null,k0=0;
     if(q.opts)corpo=h("div",{cls:"griglia"},q.opts.map((o,i)=>h("div",{cls:`mat k${kind==="vero"?i+1:i}`,"data-i":i},sim(i),o,h("span",{cls:"chi"}))));
@@ -2862,7 +2943,7 @@ function palco(){
   function pacco(s){fase="pacco";Suono.musica(.1);G.cur={kind:"pacco"};const el=h("div",{cls:"vittima sh"},"…");metti(h("div",{cls:"intro"},h("div",{cls:"ico"},"🎁"),h("h2",{cls:"sh"},"Pacco a sorpresa"),el));push({scr:"pacco"});parla("pacco");avanza=null;bar();
     const on=P().filter(([id])=>!R||online[id]),l=on.length?on:P();let c=l.filter(([id])=>!G.uscite.includes(id));if(!c.length){G.uscite=[];c=l}const v=pick(c)[0];let k=0;
     (function gira(){k++;const p=k<24?pick(l)[1]:G.players[v];if(!p)return prossimo();el.textContent=p.av+" "+p.name;Suono.fx("ruota");if(k<24)dopo(gira,60+k*k*.7);else{Suono.fx("tada");G.uscite.push(v);dopo(()=>prova(s,v),1500)}})()}
-  function prova(s,v){fase="prova";const p=G.players[v];if(!p)return prossimo();G.cur.pid=v;metti(h("div",{cls:"intro"},h("div",{cls:"vittima sh"},p.av+" "+p.name),h("p",{css:"font-size:3.4rem;font-weight:700"},s.d),h("button",{cls:"btn due",css:"align-self:flex-start",onclick:()=>pacco(s)},"Non se la sente: cambia persona")));
+  function prova(s,v){fase="prova";segna(chiave("pacco",s.d));const p=G.players[v];if(!p)return prossimo();G.cur.pid=v;metti(h("div",{cls:"intro"},h("div",{cls:"vittima sh"},p.av+" "+p.name),h("p",{css:"font-size:3.4rem;font-weight:700"},s.d),h("button",{cls:"btn due",css:"align-self:flex-start",onclick:()=>pacco(s)},"Non se la sente: cambia persona")));
     push({scr:"pacco",pid:v,q:s.d});const f=()=>voto(s,v);parti(45,f);avanza=()=>{ferma();f()};bar("Finito, si vota")}
   function voto(s,v){const p=G.players[v];if(!p)return prossimo();if(!R)return esito(s,v,null);fase="vota";metti(h("div",{cls:"intro"},h("h2",{cls:"sh"},"Promosso o bocciato?"),h("p",null,"Votate "+p.name+" dal telefono."),h("div",{cls:"stato",id:"stato"})));const qid=G.code+s.id+v;push({scr:"vota",qid,pid:v});const f=()=>esito(s,v,1);parti(15,f);ascolta(qid);statoRisposte();avanza=()=>{ferma();f()};bar("Chiudi i voti")}
   function esito(s,v,conta){smetti();fase="reveal";const p=G.players[v];if(!p)return prossimo();let si=0,tot=0;if(conta)for(const id in ans)if(id!==v){tot++;if(ans[id].v===0)si++}const ok=!tot||si*2>=tot,g=tot?50+Math.round(10*si/tot)*10:100;
